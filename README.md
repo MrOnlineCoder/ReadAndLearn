@@ -17,6 +17,12 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 * Google, "Site Reliability Engineering"
 * Douglas Comer, "The Ubiquitous B-Tree", 1979
 * P. Griffiths Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price, "Access Path Selection in a Relational Database Management System"
+* David Goldberg, "What Every Computer Scientist Should Know About Floating-Point Arithmetic", 1991 (https://www.validlab.com/goldberg/paper.pdf)
+* Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf)
+* Michael J. Fischer, Nancy A. Lynch, Michael S. Paterson, "Impossibility of Distributed Consensus with One Faulty Process", 1985 (https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf)
+* Ding Yuan et al., "Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems", 2014 (https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf)
+* Richard I. Cook, "How Complex Systems Fail", 1998 (https://www.adaptivecapacitylabs.com/HowComplexSystemsFail.pdf)
+* Nancy G. Leveson, Clark S. Turner, "An Investigation of the Therac-25 Accidents", 1993 (https://web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf)
 
 ### Read and learned
 
