@@ -15,7 +15,7 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 ### Planned
 
 * Google, "Site Reliability Engineering"
-* Douglas Comer, "The Ubiquitous B-Tree", 1979
+* Douglas Comer, "The Ubiquitous B-Tree", 1979 (http://carlosproal.com/ir/papers/p121-comer.pdf)
 * P. Griffiths Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price, "Access Path Selection in a Relational Database Management System"
 * David Goldberg, "What Every Computer Scientist Should Know About Floating-Point Arithmetic", 1991 (https://www.validlab.com/goldberg/paper.pdf)
 * Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf)

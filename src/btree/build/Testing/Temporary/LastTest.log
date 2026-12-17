@@ -1,0 +1,21 @@
+Start testing: Dec 17 02:03 EET
+----------------------------------------------------------
+1/1 Testing: btree_test
+1/1 Test: btree_test
+Command: "/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/build/btree_test"
+Directory: /Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/build
+"btree_test" start time: Dec 17 02:03 EET
+Output:
+----------------------------------------------------------
+Assertion failed: (btree_find(t, 1) != NULL), function main, file btree_test.c, line 16.
+empty: keys = 0, sz = 112
+one: keys = 0, sz = 112
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Failed.
+"btree_test" end time: Dec 17 02:03 EET
+"btree_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 02:03 EET

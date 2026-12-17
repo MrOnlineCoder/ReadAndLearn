@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/build",
+  "command": "/opt/homebrew/opt/llvm/bin/clang -I/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree -g -std=c11 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -fsanitize=address,undefined -fno-omit-frame-pointer -Wall -Wextra -Wpedantic -Wno-nullability-completeness -Wno-nullability-extension -o CMakeFiles/btree.dir/btree.c.o -c /Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/btree.c",
+  "file": "/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/btree.c",
+  "output": "CMakeFiles/btree.dir/btree.c.o"
+},
+{
+  "directory": "/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/build",
+  "command": "/opt/homebrew/opt/llvm/bin/clang -I/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree -g -std=c11 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -fsanitize=address,undefined -fno-omit-frame-pointer -Wall -Wextra -Wpedantic -Wno-nullability-completeness -Wno-nullability-extension -o CMakeFiles/btree_test.dir/btree_test.c.o -c /Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/btree_test.c",
+  "file": "/Users/mronlinecoder/Development/Education/ReadingAndLearning/src/btree/btree_test.c",
+  "output": "CMakeFiles/btree_test.dir/btree_test.c.o"
+}
+]
