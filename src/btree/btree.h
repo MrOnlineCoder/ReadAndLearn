@@ -65,6 +65,10 @@ bool btree_check(const btree_t* tree);
 /* Bytes currently allocated by the tree (tree struct + all nodes). */
 size_t btree_mem_total_usage(const btree_t* tree);
 
+/* Debug: prints the tree structure to stdout, one node per line,
+ * children indented under their parent (c0..cn = child index). */
+void btree_dump(const btree_t* tree);
+
 /* Frees the tree and all its nodes (not the user's data). */
 void btree_destroy(btree_t* tree);
 

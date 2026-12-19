@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "btree: build",
+      "type": "shell",
+      // configure is a no-op when build/ is up to date, so this is cheap to run every time
+      "command": "cmake --preset default && cmake --build --preset default",
+      "options": { "cwd": "${workspaceFolder}/src/btree" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": {
+        "base": "$gcc",
+        "fileLocation": ["autoDetect", "${workspaceFolder}/src/btree/build"]
+      },
+      "presentation": { "reveal": "silent", "clear": true }
+    }
+  ]
+}

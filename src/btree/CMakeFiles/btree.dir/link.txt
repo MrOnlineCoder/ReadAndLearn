@@ -1,2 +1,0 @@
-/usr/bin/ar qc libbtree.a CMakeFiles/btree.dir/btree.c.o
-/opt/homebrew/opt/llvm/bin/llvm-ranlib libbtree.a

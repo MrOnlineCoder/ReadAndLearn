@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // CodeLLDB (vadimcn.vscode-lldb): the most reliable C debugger on Apple Silicon
+      "name": "btree_test (lldb)",
+      "type": "lldb",
+      "request": "launch",
+      "preLaunchTask": "btree: build",
+      "program": "${workspaceFolder}/src/btree/build/btree_test",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/btree",
+      "env": {
+        // Stop in the debugger at the faulting line instead of just printing a report.
+        // LeakSanitizer cannot run under a debugger (ptrace), so leaks are off here;
+        // run ./build/btree_test from the terminal to check for leaks.
+        "ASAN_OPTIONS": "abort_on_error=1:detect_leaks=0",
+        "UBSAN_OPTIONS": "print_stacktrace=1:halt_on_error=1"
+      }
+    },
+    {
+      // Same, but asks for arguments (e.g. a PRNG seed for the full test suite)
+      "name": "btree_test with args (lldb)",
+      "type": "lldb",
+      "request": "launch",
+      "preLaunchTask": "btree: build",
+      "program": "${workspaceFolder}/src/btree/build/btree_test",
+      "args": "${input:testArgs}",
+      "cwd": "${workspaceFolder}/src/btree",
+      "env": {
+        "ASAN_OPTIONS": "abort_on_error=1:detect_leaks=0",
+        "UBSAN_OPTIONS": "print_stacktrace=1:halt_on_error=1"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "testArgs",
+      "type": "promptString",
+      "description": "Arguments for btree_test (e.g. a seed: 12345)",
+      "default": ""
+    }
+  ]
+}
