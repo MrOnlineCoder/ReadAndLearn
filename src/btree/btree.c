@@ -4,6 +4,7 @@
 #include <string.h>
 #include <memory.h>
 #include <stdio.h>
+#include <math.h>
 
 #define BTREE_MAX_KEYS(t) (t->d * 2)
 #define BTREE_MAX_CHILDREN(t) (t->d * 2 + 1)
@@ -144,18 +145,9 @@ static bool btree_check_and_split(btree_t* tree, btree_node_t* node, btree_node_
 
     btree_node_t* right = btree_make_node(tree);
 
-    //[10, 20, 30, 40, 50] mx = 4, c = 5, mid = 2
-  //[c0, c1, c2, c3, c4, c5]
+    //  [10, 20, 30, 40, 50] mx = 4, c = 5, mid = 2
+    //[c0, c1, c2, c3, c4, c5]
     // c - mid = 3
-
-
-    // for (int i = 0; i <= tree->d; i++) {
-    //     right->entries[i] = node->entries[mid + i + 1];
-    //     right->children[i - 1] = node->children[mid + i];
-    //     right->count++;
-    // }
-
-    // right->children[node->count - mid] = node->children[tree->d * 2 + 1];
 
     memmove(
         &right->entries[0],
@@ -169,22 +161,6 @@ static bool btree_check_and_split(btree_t* tree, btree_node_t* node, btree_node_
         (tree->d + 1) * sizeof(node->children[0])
     );
 
-    // if (!node->is_leaf) {
-    //     assert(node->children[tree->d * 2 + 1] != NULL);
-    // }
-
-    // memmove(
-    //     &right->entries[0],
-    //     &node->entries[mid+1],
-    //     tree->d * sizeof(node->entries[0])
-    // );
-
-    // memmove(
-    //     &right->children[0],
-    //     &node->children[mid+1],
-    //     tree->d * sizeof(node->children[0])
-    // );
-
     node->count = tree->d;
     right->count = tree->d;  
 
@@ -192,9 +168,6 @@ static bool btree_check_and_split(btree_t* tree, btree_node_t* node, btree_node_
 
     //root is being split
     if (parent == NULL) { 
-        btree_dump(tree);
-        printf("splitting root at %d\n", mid_entry->key);
-
         btree_node_t* new_root = btree_make_node(tree);
         new_root->count = 1;
         new_root->entries[0] = *mid_entry;
@@ -205,10 +178,6 @@ static bool btree_check_and_split(btree_t* tree, btree_node_t* node, btree_node_
         tree->root = new_root;
     } else {
         assert(parent != NULL);
-
-        btree_dump(tree);
-
-        printf("splitting node %d at key %d\n", node->gen, mid_entry->key);
 
         int insert_at = 0;
 
@@ -271,11 +240,7 @@ bool btree_insert(btree_t* tree, btree_key_t key, void* data) {
 
             if (i >= node->count) {
                 node = node->children[i];
-
-                printf("lvl %d: entering rightmost child\n", path_length);
             } else if (key < node->entries[i].key) {
-                printf("lvl %d: entering child with key %d < %d", path_length, key, node->entries[i].key);
-
                 node = node->children[i];
             } else {
                 continue;
@@ -343,8 +308,17 @@ size_t btree_size(const btree_t* tree) {
 }
 
 int btree_height(const btree_t* tree) {
-    assert(tree != NULL);
-    return 1;
+    if (tree->keys_in_use == 0) return 0;
+    
+    int height = 1;
+    btree_node_t* node = tree->root;
+
+    while (node && !node->is_leaf) {
+        node = node->children[0];
+        height++;
+    }
+
+    return height;
 }
 
 void btree_range(const btree_t* tree, btree_key_t lo, btree_key_t hi,
@@ -353,8 +327,26 @@ void btree_range(const btree_t* tree, btree_key_t lo, btree_key_t hi,
                  }
 
 
-bool btree_check(const btree_t* tree) {
+
+static bool btree_check_visitor(const btree_t* tree, const btree_node_t* node, int depth) {
+    if (depth > 0) { //non root node
+
+        //d..2d values count invariant
+        if (node->count < tree->d || node->count > tree->d) return false;
+        
+        //ascending order invariant
+        for (int i = 1; i < node->count; i++) {
+            if (node->entries[i-1].key > node->entries[i].key) {
+                return false;
+            }
+        }
+    }
+
     return true;
+}
+
+bool btree_check(const btree_t* tree) {
+    return btree_check_visitor(tree, tree->root, 0);
 }
 
 size_t btree_mem_total_usage(const btree_t* tree) {
@@ -362,9 +354,19 @@ size_t btree_mem_total_usage(const btree_t* tree) {
     return tree->mem_usage;
 }
 
+
+/* Removes `key`. Returns false if `key` is absent (tree unchanged). */
+bool btree_delete(btree_t* tree, btree_key_t key) {
+    assert(tree != NULL);
+
+    if (!btree_exists(tree, key)) return false;
+
+    
+}
+
 /* ---- debug dump ---------------------------------------------------------- */
 
-#define BTREE_DUMP_MAX_DEPTH 20 /* guards against cycles in a broken tree */
+#define BTREE_DUMP_MAX_DEPTH 64 /* guards against cycles in a broken tree */
 
 static void btree_dump_node(const btree_t* tree, const btree_node_t* node,
                             char* prefix, size_t prefix_len, bool is_last,

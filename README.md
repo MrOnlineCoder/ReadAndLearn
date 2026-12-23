@@ -12,19 +12,22 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 
 ### Current
 
+* Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf)
+
 ### Planned
 
 * Google, "Site Reliability Engineering"
-* Douglas Comer, "The Ubiquitous B-Tree", 1979 (http://carlosproal.com/ir/papers/p121-comer.pdf)
 * P. Griffiths Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price, "Access Path Selection in a Relational Database Management System"
 * David Goldberg, "What Every Computer Scientist Should Know About Floating-Point Arithmetic", 1991 (https://www.validlab.com/goldberg/paper.pdf)
-* Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf)
 * Michael J. Fischer, Nancy A. Lynch, Michael S. Paterson, "Impossibility of Distributed Consensus with One Faulty Process", 1985 (https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf)
 * Ding Yuan et al., "Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems", 2014 (https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf)
 * Richard I. Cook, "How Complex Systems Fail", 1998 (https://www.adaptivecapacitylabs.com/HowComplexSystemsFail.pdf)
 * Nancy G. Leveson, Clark S. Turner, "An Investigation of the Therac-25 Accidents", 1993 (https://web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf)
+* Sanjay Ghemawat, Howard Gobioff, Shun-Tak Leung, "The Google File System", 2003 (https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
+* Jeffrey Dean, Sanjay Ghemawat, "MapReduce: Simplified Data Processing on Large Clusters", 2004 (https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 
 ### Read and learned
 
 * Leslie Lamport, "Time, Clocks, and the Ordering of Events in a Distributed System", 1978 (https://lamport.azurewebsites.net/pubs/time-clocks.pdf) @ November 2026
 * Vinton G. Cerf and Robert E. Kahn, "A Protocol for Packet Network Intercommunication", 1974 (https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/cerf74.pdf#page=6.61) @ December 2026
+* Douglas Comer, "The Ubiquitous B-Tree", 1979 (http://carlosproal.com/ir/papers/p121-comer.pdf) @ December 2026
