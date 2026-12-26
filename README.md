@@ -25,6 +25,9 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 * Nancy G. Leveson, Clark S. Turner, "An Investigation of the Therac-25 Accidents", 1993 (https://web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf)
 * Sanjay Ghemawat, Howard Gobioff, Shun-Tak Leung, "The Google File System", 2003 (https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
 * Jeffrey Dean, Sanjay Ghemawat, "MapReduce: Simplified Data Processing on Large Clusters", 2004 (https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* Josh Aas, "Understanding the Linux 2.6.8.1 CPU Scheduler", 2005 (https://www.cs.unm.edu/%7Eeschulte/classes/cs587/data/10.1.1.59.6385.pdf)
+* Chandandeep Singh Pabla, "Completely Fair Scheduler", 2009 (https://www.linuxjournal.com/node/10267)
+* Jeff Bonwick, "The Slab Allocator: An Object-Caching Kernel Memory Allocator", 1994 (https://people.eecs.berkeley.edu/~kubitron/courses/cs194-24-S13/hand-outs/bonwick_slab.pdf)
 
 ### Read and learned
 
