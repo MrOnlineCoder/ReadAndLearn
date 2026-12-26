@@ -12,7 +12,7 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 
 ### Current
 
-* Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf)
+* Jeff Bonwick, "The Slab Allocator: An Object-Caching Kernel Memory Allocator", 1994 (https://people.eecs.berkeley.edu/~kubitron/courses/cs194-24-S13/hand-outs/bonwick_slab.pdf)
 
 ### Planned
 
@@ -27,10 +27,10 @@ Part of papers list was borrowed from my friend at https://protectorrtd.github.i
 * Jeffrey Dean, Sanjay Ghemawat, "MapReduce: Simplified Data Processing on Large Clusters", 2004 (https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 * Josh Aas, "Understanding the Linux 2.6.8.1 CPU Scheduler", 2005 (https://www.cs.unm.edu/%7Eeschulte/classes/cs587/data/10.1.1.59.6385.pdf)
 * Chandandeep Singh Pabla, "Completely Fair Scheduler", 2009 (https://www.linuxjournal.com/node/10267)
-* Jeff Bonwick, "The Slab Allocator: An Object-Caching Kernel Memory Allocator", 1994 (https://people.eecs.berkeley.edu/~kubitron/courses/cs194-24-S13/hand-outs/bonwick_slab.pdf)
 
 ### Read and learned
 
 * Leslie Lamport, "Time, Clocks, and the Ordering of Events in a Distributed System", 1978 (https://lamport.azurewebsites.net/pubs/time-clocks.pdf) @ November 2026
 * Vinton G. Cerf and Robert E. Kahn, "A Protocol for Packet Network Intercommunication", 1974 (https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/cerf74.pdf#page=6.61) @ December 2026
 * Douglas Comer, "The Ubiquitous B-Tree", 1979 (http://carlosproal.com/ir/papers/p121-comer.pdf) @ December 2026
+* Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf) @ December 2026
