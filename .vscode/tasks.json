@@ -13,6 +13,18 @@
         "fileLocation": ["autoDetect", "${workspaceFolder}/src/btree/build"]
       },
       "presentation": { "reveal": "silent", "clear": true }
+    },
+    {
+      "label": "slab: build",
+      "type": "shell",
+      "command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug && cmake --build build",
+      "options": { "cwd": "${workspaceFolder}/src/slab" },
+      "group": "build",
+      "problemMatcher": {
+        "base": "$gcc",
+        "fileLocation": ["autoDetect", "${workspaceFolder}/src/slab/build"]
+      },
+      "presentation": { "reveal": "silent", "clear": true }
     }
   ]
 }

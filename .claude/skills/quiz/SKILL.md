@@ -6,7 +6,7 @@ description: Quiz user on an article or concept to make sure he understands it w
 Interview the user until there is enough evidence that he understands the topic asked about.
 Assume `CURRENT` topic to be the target one.
 
-Work the interview in **rounds**, from most broad to most specific, up to 5.
+Work the interview in **rounds**, from most broad to most specific, up to 5 (you can reduce the amount of rounds if needed).
 
 Format a round like so:
 
