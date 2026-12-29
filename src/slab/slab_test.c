@@ -31,6 +31,16 @@
 #define MAX_OBJS  4096
 #define READY     0xA5 /* every byte of a constructed object */
 
+#define OS_PAGE_SIZE (16*1024)
+
+void* slab_on_request_page(void) {
+    return aligned_alloc(OS_PAGE_SIZE, OS_PAGE_SIZE);
+} 
+
+void slab_on_release_page(void* page) {
+    free(page);
+}
+
 static void*  built[MAX_OBJS]; /* constructed buffers, in constructor order */
 static size_t ctor_calls;
 static size_t dtor_calls;

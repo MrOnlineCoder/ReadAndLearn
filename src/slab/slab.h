@@ -22,6 +22,17 @@ typedef struct slab_cache {
     slab_t* tail;
 } slab_cache_t;
 
+
+/**
+ * These two functions must be implemented by user code and implement, respectively, request or release of a VM page
+ * 
+ * The page must be aligned to address of it's size (4KB on a 4KB address for example).
+ * Return NULL on allocation is there is an error
+ */
+extern void* slab_on_request_page(void);
+
+extern void slab_on_release_page(void* page); 
+
 /**
  * Initializes a Slab-based cache.
  * 

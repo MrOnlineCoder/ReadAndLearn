@@ -6,7 +6,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#define OS_PAGE_SIZE 16*1024
+#define OS_PAGE_SIZE (16*1024)
 #define SLAB_MAX_OBJECT_SIZE_RATIO 1/8
 #define PAGE_TO_SLAB(x) (slab_t*) ((uint8_t*) (x) + OS_PAGE_SIZE - sizeof(slab_t))
 #define SLAB_TO_PAGE(x) (void*) ((uint8_t*) x + sizeof(slab_t) - OS_PAGE_SIZE)
@@ -18,8 +18,12 @@ typedef struct slab {
     void* freelist;
 } slab_t;
 
+static bool is_pow2(int x){
+    return x != 0 && (x & (x - 1)) == 0;
+}
+
 static void* request_page(void) {
-    void* page = aligned_alloc(OS_PAGE_SIZE, OS_PAGE_SIZE);
+    void* page = slab_on_request_page();
 
     printf("slab: requested page at %p\n", page);
 
@@ -28,7 +32,7 @@ static void* request_page(void) {
 
 static void release_page(void* page) {
     printf("slab: released page %p\n", page);
-    free(page);
+    slab_on_release_page(page);
     return;
 }
 
@@ -112,7 +116,7 @@ static inline void assert_cache(slab_cache_t* cache) {
 
 bool slab_cache_init(slab_cache_t* cache, const char* name, size_t size, int align, slab_ctor_t ctor, slab_dtor_t dtor) { 
     if (size <= 0 || size > (OS_PAGE_SIZE * SLAB_MAX_OBJECT_SIZE_RATIO - 1)) return false;
-    if (align > 0 && align % 2 != 0) return false;
+    if (align > 0 && !is_pow2(align)) return false;
 
     cache->align = align <= 0 ? sizeof(max_align_t) : align;
     cache->name = name ? name : "?";
@@ -245,6 +249,9 @@ void slab_cache_destroy(slab_cache_t* cache) {
 
     cache->align = 0;
     cache->obj_size = 0;
+    cache->head = NULL;
+    cache->tail = NULL;
+    cache->total_slabs = 0;
 }
 
 int slab_cache_reap(slab_cache_t* cache) { 
