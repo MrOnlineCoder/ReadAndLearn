@@ -4,9 +4,16 @@ This repository contains my personal space for reading and learning CompSci/Soft
 
 There is a `quiz` skill that you can you as well by yourself, if you want.
 
-All rights to papers/books belong to their original authors and publishers. 
+All rights to papers/books belong to their original authors and publishers.
 
 Part of papers list was borrowed from my friend at https://protectorrtd.github.io/reading/ - thanks to him for initial research on interesting topics.
+
+Some papers' concepts are implemented in [/src](/src) folder, which poses the following limitations:
+
+* all code must be written by hand
+* AI can only be used as mentor on very hard questions or ambiguous readings in the paper
+* implementation must pass a test suite, that covers core paper ideas (the tests can be AI generated)
+* all debugging, fixing and ensuring test passing must be done manually like in good old days
 
 ## Reading list
 
