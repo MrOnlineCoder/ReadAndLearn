@@ -19,7 +19,7 @@ Some papers' concepts are implemented in [/src](/src) folder, which poses the fo
 
 ### Current
 
-* Richard I. Cook, "How Complex Systems Fail", 1998 (https://www.adaptivecapacitylabs.com/HowComplexSystemsFail.pdf)
+* Jeffrey Dean, Sanjay Ghemawat, "MapReduce: Simplified Data Processing on Large Clusters", 2004 (https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 
 ### Planned
 
@@ -30,7 +30,6 @@ Some papers' concepts are implemented in [/src](/src) folder, which poses the fo
 * Ding Yuan et al., "Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems", 2014 (https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf)
 * Nancy G. Leveson, Clark S. Turner, "An Investigation of the Therac-25 Accidents", 1993 (https://web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf)
 * Sanjay Ghemawat, Howard Gobioff, Shun-Tak Leung, "The Google File System", 2003 (https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
-* Jeffrey Dean, Sanjay Ghemawat, "MapReduce: Simplified Data Processing on Large Clusters", 2004 (https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 * Josh Aas, "Understanding the Linux 2.6.8.1 CPU Scheduler", 2005 (https://www.cs.unm.edu/%7Eeschulte/classes/cs587/data/10.1.1.59.6385.pdf)
 * Chandandeep Singh Pabla, "Completely Fair Scheduler", 2009 (https://www.linuxjournal.com/node/10267)
 
@@ -41,3 +40,4 @@ Some papers' concepts are implemented in [/src](/src) folder, which poses the fo
 * Douglas Comer, "The Ubiquitous B-Tree", 1979 (http://carlosproal.com/ir/papers/p121-comer.pdf) @ December 2026
 * Ulrich Drepper, "What Every Programmer Should Know About Memory", 2007 (https://www.akkadia.org/drepper/cpumemory.pdf) @ December 2026
 * Jeff Bonwick, "The Slab Allocator: An Object-Caching Kernel Memory Allocator", 1994 (https://people.eecs.berkeley.edu/~kubitron/courses/cs194-24-S13/hand-outs/bonwick_slab.pdf) @ December 2026
+* Richard I. Cook, "How Complex Systems Fail", 1998 (https://www.adaptivecapacitylabs.com/HowComplexSystemsFail.pdf) @ December 2026
